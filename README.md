@@ -5,8 +5,7 @@ This project compares Maximum Bidding (control group) and Average Bidding (test 
 ## Project files
 
 - [`abtesting.ipynb`](abtesting.ipynb): data preparation, exploratory analysis, assumption checks, and hypothesis testing.
-- [`datasets/ab_testing.xlsx`](datasets/ab_testing.xlsx): Excel workbook containing the control and test groups.
-- [`AB_Testi.pdf`](AB_Testi.pdf): project brief.
+
 
 ## How to run
 
